@@ -1,3 +1,15 @@
+<!-- Portfolio summary -->
+
+# Cabinet N°7 — MERN E-commerce Application
+
+> Full-stack e-commerce application with a product catalogue, shopping cart, order workflow, and administration interface.
+
+**Focus:** MongoDB · Express · React · Node.js · Vite · Mongoose · JWT
+
+This project demonstrates full-stack application architecture and API-driven development. The existing setup, API reference, and security notes are retained below.
+
+---
+
 # Cabinet N°7 — boutique en ligne (stack MERN)
 
 Boutique généraliste haut de gamme : vitrine, panier, tunnel de paiement et
